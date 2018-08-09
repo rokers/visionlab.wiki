@@ -1,0 +1,1 @@
+We investigate the neural and psychological mechanisms of human vision. Our research is based on measurements of behavior (using virtual reality and psychophysics), neuroimaging (functional and structural MRI), and computational modeling. We are particularly interested in the perception of 3D motion, that is motion in naturalistic three-dimensional environments.
